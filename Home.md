@@ -23,7 +23,7 @@ Game over conditions include colliding with the border, running out of health or
 Functions for drawing the background, snake, item, and enemy on the canvas are defined.
 Colors and styles are specified for each element.
 
-6.Game Over and Restart:
+6. Game Over and Restart:
 When the game is over, a "Game Over" message is displayed, and the highest score is saved.
 The option to restart the game is provided.
 
